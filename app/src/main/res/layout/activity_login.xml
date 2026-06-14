@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/white"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="500dp"
+        android:layout_height="400dp"
+        android:src="@drawable/kidslogo" />
+    <TextView
+        android:text="Child Assessment App"
+        android:textSize="20sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginBottom="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        />
+    <EditText
+        android:id="@+id/email"
+        android:hint="Teacher Email"
+        android:backgroundTint="@color/blue"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:focusableInTouchMode="true"/>
+
+    <EditText
+        android:id="@+id/password"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:backgroundTint="@color/pink"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:focusableInTouchMode="true"/>
+
+    <Button
+        android:id="@+id/loginBtn"
+        android:text="Login"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FFC107"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"/>
+    <Button
+        android:id="@+id/registerBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create Account"
+        android:backgroundTint="#FFC107"/>
+
+    <ImageView
+        android:id="@+id/chatBtn"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@drawable/cb"
+        android:paddingRight="2dp"
+        />
+</LinearLayout>
